@@ -385,7 +385,7 @@ button { font-family: inherit; }
       </label>
       <label class="ai-field">
         <span>Model</span>
-        <input type="text" id="aiModelInput" placeholder="gpt-6.3-astra" spellcheck="false" />
+        <input type="text" id="aiModelInput" placeholder="gpt-6.1-sol" spellcheck="false" />
       </label>
       <label class="ai-check">
         <input type="checkbox" id="aiAuditInput" checked />
@@ -1876,11 +1876,11 @@ const APP_RELEASES = [
 
 /* The slots `polymathlc/cer` writes. Do not rename without changing it there. */
 const AI_STORE = { key: 'sq_openai_key', model: 'sq_openai_model' };
-const AI_DEFAULT_MODEL = 'gpt-6.3-astra';
+const AI_DEFAULT_MODEL = 'gpt-6.1-sol';
 /* Earlier defaults, and the gpt-4 models OpenAI switches off on 14 Jan 2027. One of
    these still saved was never a choice (or cannot answer any more), so the new default
    is used. A model picked by hand in the Science portal is marked there and is kept. */
-const AI_OLD_DEFAULTS = ['gpt-5.6-sol', 'gpt-6-astra', 'gpt-6.1-sol'], AI_RETIRED = /^gpt-4/;
+const AI_OLD_DEFAULTS = ['gpt-5.6-sol', 'gpt-6-astra', 'gpt-6.3-astra'], AI_RETIRED = /^gpt-4/;
 
 /* The page is written for a 1000 px-wide sheet whatever the scan's resolution
    is, and the SVG viewBox scales that up to the raster. One predictable
